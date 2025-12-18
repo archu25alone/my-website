@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MPB CRACK | Home Tuition & Skill Courses</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:'Poppins',sans-serif}
+body{background:#f2f6ff;color:#333}
+header{background:linear-gradient(120deg,#667eea,#764ba2);color:#fff;padding:80px 20px;text-align:center;position:relative}
+header h1{font-size:3rem;letter-spacing:2px}
+header p{margin-top:15px;font-size:1.2rem;opacity:.95}
+header::after{content:'';position:absolute;bottom:-1px;left:0;width:100%;height:60px;background:#f2f6ff;border-top-left-radius:50% 100%;border-top-right-radius:50% 100%}
+nav{background:#fff;display:flex;justify-content:center;gap:25px;padding:18px;position:sticky;top:0;z-index:10;box-shadow:0 4px 15px rgba(0,0,0,.1)}
+nav a{text-decoration:none;color:#5a67d8;font-weight:600;transition:.3s}
+nav a:hover{color:#764ba2}
+section{padding:70px 20px;max-width:1200px;margin:auto}
+.title{text-align:center;margin-bottom:45px}
+.title h2{font-size:2.4rem;color:#5a67d8}
+.title p{color:#666;margin-top:8px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:30px}
+.card{background:#fff;border-radius:20px;padding:35px;box-shadow:0 15px 35px rgba(0,0,0,.12);transition:.4s;position:relative;overflow:hidden}
+.card::before{content:'';position:absolute;top:-50%;right:-50%;width:120px;height:120px;background:rgba(102,126,234,.15);border-radius:50%}
+.card:hover{transform:translateY(-10px)}
+.card h3{color:#5a67d8;margin-bottom:10px}
+.btn{background:linear-gradient(135deg,#667eea,#764ba2);color:#fff;padding:14px 35px;border:none;border-radius:30px;cursor:pointer;font-size:1rem;box-shadow:0 8px 20px rgba(0,0,0,.2)}
+.btn:hover{opacity:.9}
+form{display:grid;gap:18px;max-width:520px;margin:auto}
+input,textarea,select{padding:14px;border-radius:10px;border:1px solid #ccc;font-size:.95rem}
+footer{background:#111;color:#fff;text-align:center;padding:25px;margin-top:40px}
+#langToggle{position:fixed;top:20px;right:20px;background:#fff;border-radius:25px;padding:8px 18px;cursor:pointer;font-weight:600;box-shadow:0 8px 20px rgba(0,0,0,.2);z-index:9999}
+#enrollForm{display:none}
+#contactInfo{display:none;text-align:center;margin-top:20px}
+</style>
+</head>
+<body>
+
+<div id="langToggle" onclick="toggleLang()">EN</div>
+<header>
+<h1>MPB CRACK</h1>
+<p id="tagline">Home Tuition & Skill Courses | Puducherry</p>
+<button class="btn" onclick="showForm()">Enroll Now</button>
+<button class="btn" onclick="showContact()">Contact</button>
+</header>
+
+<section id="school" style="background:linear-gradient(135deg,#ffecd2,#fcb69f);border-radius:25px;margin:40px auto;padding:60px 20px;max-width:1200px;text-align:center;box-shadow:0 15px 35px rgba(0,0,0,.15)">
+<h2 style="font-size:2.5rem;color:#d35400" id="schoolTitle">🏫 Home Tuition Available</h2>
+<p id="schoolDesc" style="font-size:1.2rem;margin-top:15px;color:#333">Pre-KG to 10th – All Subjects<br>11th & 12th – Computer Science Department & Home Science Department</p>
+<p style="margin-top:15px;font-weight:600">Personal Attention • Strong Basics • Exam Focus</p>
+</section>
+
+<section id="skills">
+<div class="title">
+<h2 id="skillsTitle">Skill Courses</h2>
+<p id="skillsDesc">Enhance your skills for career growth</p>
+</div>
+<div class="cards">
+<div class="card"><h3>Python Programming</h3><p>From basics to advanced with hands-on projects.</p></div>
+<div class="card"><h3>Interview Skills & CA Application</h3><p>Career guidance, resume building & interview preparation.</p></div>
+<div class="card"><h3>Spoken English</h3><p>Improve fluency, confidence & communication skills.</p></div>
+<div class="card"><h3>Combined Course</h3><p>Python + English + Interview skills.</p></div>
+</div>
+</section>
+
+<section id="fees">
+<div class="title"><h2 id="feeTitle">Fees & Batch Timings</h2></div>
+<div class="cards">
+<div class="card"><h3>Home Tuition Pre-KG to 1st</h3><p>Monthly Fee: ₹200</p></div>
+<div class="card"><h3>2nd to 5th</h3><p>Monthly Fee: ₹350</p></div>
+<div class="card"><h3>6th to 9th</h3><p>Monthly Fee: ₹400</p></div>
+<div class="card"><h3>10th</h3><p>Monthly Fee: ₹600</p></div>
+<div class="card"><h3>11th & 12th</h3><p>Monthly Fee: ₹800</p></div>
+<div class="card"><h3>Python</h3><p>Admission ₹1500<br>Monthly ₹600</p></div>
+<div class="card"><h3>Interview + CA</h3><p>Admission ₹1000<br>Monthly ₹600</p></div>
+<div class="card"><h3>English</h3><p>Admission ₹1500<br>Monthly ₹500</p></div>
+<div class="card"><h3>Combined</h3><p>Admission ₹1600<br>Monthly ₹800</p></div>
+</div>
+<p style="text-align:center;margin-top:25px;font-weight:600" id="timing">Weekdays: 6–7.30 & 8–9.30 | Weekends flexible</p>
+</section>
+
+<section id="enrollForm">
+<div class="title"><h2 id="admissionTitle">Admission / Enquiry</h2></div>
+<form action="https://formspree.io/f/mqarroep" method="POST" id="form">
+<input type="text" name="name" placeholder="Student Name" required>
+<select name="courseType" id="courseType" required onchange="toggleSchoolField()">
+<option value="">Select Course Type</option>
+<option value="tuition">Home Tuition</option>
+<option value="skill">Skill Development</option>
+</select>
+<input type="text" name="schoolName" id="schoolName" placeholder="School Name" style="display:none">
+<input type="tel" name="mobile" placeholder="Mobile Number" required>
+<input type="email" name="email" placeholder="Email" required>
+<p id="weeklyTest" style="display:none;font-weight:600;color:#d35400">Weekly tests will be conducted and reports will be sent to parents.</p>
+<input type="hidden" name="_redirect" value="thankyou.html">
+<button class="btn" type="submit">Submit</button>
+</form>
+</section>
+
+<section id="contactInfo">
+<div class="cards">
+<div class="card">
+<h3>📞 Call Now</h3>
+<p><a href="tel:8838103650" style="font-size:1.2rem;font-weight:700;color:#2c3e50">8838103650</a></p>
+<p><a href="tel:8148261810" style="font-size:1.2rem;font-weight:700;color:#2c3e50">8148261810</a></p>
+<p>Email: archuarchu010@gmail.com</p>
+</div>
+</div>
+</section>
+
+<script>
+// Language Toggle
+let tamil=false;
+function toggleLang(){
+  tamil=!tamil;
+  document.getElementById('langToggle').innerText = tamil ? 'EN' : 'தமிழ்';
+  document.getElementById('tagline').innerText = tamil ? 'முகப்பு பயிற்சி & திறன் பயிற்சி | புதுச்சேரி' : 'Home Tuition & Skill Courses | Puducherry';
+  document.getElementById('schoolTitle').innerText = tamil ? '🏫 முகப்பு பயிற்சி கிடைக்கும்' : '🏫 Home Tuition Available';
+  document.getElementById('schoolDesc').innerText = tamil ? 'முன்னணி KG முதல் 10ம் வகுப்பு – அனைத்து பாடங்கள்\n11ம் & 12ம் வகுப்பு – கணினி அறிவியல் மற்றும் ஹோம் சயின்ஸ்' : 'Pre-KG to 10th – All Subjects\n11th & 12th – Computer Science Department & Home Science Department';
+  document.getElementById('skillsTitle').innerText = tamil ? 'திறன் பயிற்சிகள்' : 'Skill Courses';
+  document.getElementById('feeTitle').innerText = tamil ? 'கட்டண விவரம் & நேரங்கள்' : 'Fees & Batch Timings';
+  document.getElementById('admissionTitle').innerText = tamil ? 'சேர்க்கை / விசாரணை' : 'Admission / Enquiry';
+  document.getElementById('timing').innerText = tamil ? 'வாரநாட்கள்: 6–7.30 & 8–9.30 | வார இறுதி: தேவைக்கேற்ப' : 'Weekdays: 6–7.30 & 8–9.30 | Weekends flexible';
+}
+
+// Enroll & Contact buttons
+function showForm(){
+  document.getElementById('enrollForm').scrollIntoView({behavior:'smooth'});
+  document.getElementById('enrollForm').style.display='block';
+  document.getElementById('contactInfo').style.display='none';
+}
+function showContact(){
+  document.getElementById('contactInfo').style.display='block';
+  document.getElementById('enrollForm').style.display='none';
+}
+
+// Show school name & weekly test if Tuition selected
+function toggleSchoolField(){
+  let type=document.getElementById('courseType').value;
+  if(type==='tuition'){
+    document.getElementById('schoolName').style.display='block';
+    document.getElementById('weeklyTest').style.display='block';
+  } else {
+    document.getElementById('schoolName').style.display='none';
+    document.getElementById('weeklyTest').style.display='none';
+  }
+}
+</script>
+
+<footer>
+<p>© 2025 MPB CRACK | Empowering Careers</p>
+</footer>
+</body>
+</html>
